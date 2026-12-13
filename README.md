@@ -69,6 +69,7 @@ Official integrations are maintained by companies building production ready MCP 
 - **[Azure DevOps](https://github.com/microsoft/azure-devops-mcp)** - The MCP server for Azure DevOps, bringing the power of Azure DevOps directly to your agents.
 - **[Bankless Onchain](https://github.com/bankless/onchain-mcp)** - Query Onchain data, like ERC20 tokens, transaction history, smart contract state.
 - **[Baserow](https://baserow.io/user-docs/mcp-server)** - Read and write access to your Baserow tables.
+- **[bimetrics](https://bimetrics.de/mcp)** - Official remote MCP server for German GoBD accounting (309-311 live tools, OAuth 2.1 + PKCE) covering receipts, bank matching, ZUGFeRD/XRechnung e-invoices, UStVA/ERiC validation, and DATEV EXTF export via `https://app.bimetrics.de/mcp` ([recipes & examples](https://github.com/bimetrics1337/german-accounting-mcp-recipes)).
 - **[Box](https://github.com/box-community/mcp-server-box)** - Interact with the Intelligent Content Management platform through Box AI.
 - **[Bright Data](https://github.com/brightdata/brightdata-mcp)** - Discover, extract, and interact with the web - one interface powering automated access across the public internet.
 - **[Browserbase](https://github.com/browserbase/mcp-server-browserbase)** - Automate browser interactions in the cloud (e.g. web navigation, data extraction, form filling, and more)
